@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: hsl(202, 86%, 94%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    background-color: white;
+    border-radius: 24px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Left Section */
+.left-section {
+    padding: 40px;
+    width: 50%;
+    background: white;
+}
+
+.content__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.content__wrapper h2 {
+    color: hsl(202, 55%, 16%);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.clear-link {
+    color: hsl(202, 55%, 16%);
+    text-decoration: underline;
+    font-size: 16px;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.clear-link:hover {
+    opacity: 1;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 24px;
+}
+
+.label {
+    display: block;
+    color: hsl(200, 26%, 54%);
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.input-wrapper {
+    display: flex;
+    border: 1px solid hsl(200, 24%, 40%);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.input-wrapper:hover {
+    border-color: hsl(202, 55%, 16%);
+}
+
+.input-wrapper input {
+    width: 140px;
+    border: none;
+    outline: none;
+    padding: 12px 16px;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: inherit;
+}
+
+.input-wrapper input::placeholder {
+    color: hsl(200, 26%, 54%);
+    opacity: 0.4;
+}
+
+.input-wrapper .icon {
+    background-color: rgb(193, 231, 233);
+    color: hsl(200, 26%, 54%);
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.input-wrapper:focus-within .icon {
+    color: hsl(202, 55%, 16%);
+}
+
+/* Form Row */
+.form-row {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+/* Radio Options */
+.radio-option {
+    border: 1px solid hsl(200, 24%, 40%);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.radio-option input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 16px;
+}
+
+.radio-option label {
+    flex: 1;
+    font-size: 18px;
+    font-weight: 700;
+    color: hsl(202, 55%, 16%);
+    cursor: pointer;
+}
+
+.radio-option:has(input:checked) {
+    background-color: hsl(61, 70%, 52%, 0.15);
+    border-color: hsl(61, 70%, 52%);
+}
+
+/* Calculate Button */
+.calculate-btn {
+    width: 100%;
+    max-width: 320px;
+    background-color: hsl(61, 70%, 52%);
+    color: hsl(202, 55%, 16%);
+    border: none;
+    border-radius: 999px;
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-family: inherit;
+    margin-top: 40px;
+}
+
+.calculate-btn:hover {
+    background-color: hsl(61, 70%, 42%);
+}
+
+.calculate-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Right Section */
+.right-section {
+    background-color: hsl(202, 55%, 16%);
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    border-bottom-left-radius: 80px;
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 400px;
+}
+
+.empty-state img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 24px;
+}
+
+.right-section h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.right-section p {
+    font-size: 16px;
+    color: hsl(200, 26%, 54%);
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+
+    .right-section {
+        border-bottom-left-radius: 0;
+        border-radius: 0;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .calculate-btn {
+        max-width: 100%;
+    }
+}

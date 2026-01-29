@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="content__wrapper">
+                <h2>Mortgage Calculator</h2>
+                <a href="#" class="clear-link">Clear All</a>
+            </div>
+
+            <div class="form-group">
+                <label class="label">Mortgage Amount</label>
+                <div class="input-wrapper left-icon">
+                    <span class="icon">£</span>
+                    <input type="number">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="label">Mortgage Term</label>
+                    <div class="input-wrapper right-icon">
+                        <input type="number">
+                        <span class="icon">years</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="label">Interest Rate</label>
+                    <div class="input-wrapper right-icon">
+                        <input type="number">
+                        <span class="icon">%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="label">Mortgage Type</label>
+
+                <div class="radio-option">
+                    <input type="radio" id="repayment" name="mortgage-type">
+                    <label for="repayment">Repayment</label>
+                </div>
+
+                <div class="radio-option">
+                    <input type="radio" id="interest-only" name="mortgage-type">
+                    <label for="interest-only">Interest Only</label>
+                </div>
+            </div>
+
+            <button class="calculate-btn">
+                <img src="img/icon-calculator.svg" alt="Calculator Icon">
+                Calculate Repayments
+            </button>
+        </div>
+
+        <div class="right-section">
+            <div class="empty-state">
+                <img src="img/illustration-empty.svg" alt="Calculator illustration">
+                <h2>Results shown here</h2>
+                <p>Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
